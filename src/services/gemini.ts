@@ -29,9 +29,14 @@ function isExhausted(error: any): boolean {
   const msg = (error.message || "").toLowerCase();
   return (
     error.status === 429 ||
+    error.status === 400 ||
     msg.includes("429") ||
+    msg.includes("400") ||
     msg.includes("quota") ||
-    msg.includes("exhausted")
+    msg.includes("exhausted") ||
+    msg.includes("expired") ||
+    msg.includes("api_key_invalid") ||
+    msg.includes("renew")
   );
 }
 
