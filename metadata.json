@@ -1,0 +1,7 @@
+{
+  "name": "Remix: ByteScan",
+  "description": "Intelligent multi-agent universal file/data analysis tool.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
