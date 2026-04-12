@@ -1,0 +1,10 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Top Left - Filled -->
+  <rect x="2" y="2" width="9" height="9" fill="#111111"/>
+  <!-- Top Right - Outlined -->
+  <rect x="13.5" y="2.5" width="8" height="8" fill="none" stroke="#111111" stroke-width="2"/>
+  <!-- Bottom Left - Outlined -->
+  <rect x="2.5" y="13.5" width="8" height="8" fill="none" stroke="#111111" stroke-width="2"/>
+  <!-- Bottom Right - Filled -->
+  <rect x="13" y="13" width="9" height="9" fill="#111111"/>
+</svg>
